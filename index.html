@@ -17,13 +17,20 @@
       --maroon: #873c58;
       --slate: #46576b;
     }
+
     * { box-sizing: border-box; }
-    html, body { margin: 0; min-height: 100%; }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+    }
+
     body {
       background: #edf1f3;
       color: var(--ink);
       font-family: Arial, Helvetica, sans-serif;
     }
+
     .card {
       width: 100%;
       max-width: 590px;
@@ -33,9 +40,10 @@
       background: #fff;
       box-shadow: 0 5px 25px rgba(20, 45, 55, .12);
     }
+
     .header {
-      height: 353px;
-      padding: 77px 24px 45px;
+      min-height: 353px;
+      padding: 48px 24px 35px;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -43,6 +51,7 @@
       color: #fff;
       background: linear-gradient(112deg, #075a68 0%, #078579 100%);
     }
+
     .avatar {
       width: 112px;
       height: 112px;
@@ -57,12 +66,14 @@
       font-size: 39px;
       font-weight: 700;
     }
+
     h1 {
       margin: 0;
       font-size: 36px;
       line-height: 1.2;
       font-weight: 700;
     }
+
     .designation {
       margin: 12px 0 0;
       color: rgba(255,255,255,.93);
@@ -70,13 +81,24 @@
       line-height: 1.35;
       font-weight: 400;
     }
+
+    .company {
+      margin: 12px 0 0;
+      color: rgba(255,255,255,.93);
+      font-size: 16px;
+      line-height: 1.35;
+      font-weight: 400;
+    }
+
     .details {
       padding: 31px 32px 34px;
     }
+
     .field {
       padding: 20px 0 19px;
       border-bottom: 1px solid var(--line);
     }
+
     .field-label {
       display: block;
       margin: 0 0 9px;
@@ -86,6 +108,7 @@
       font-weight: 700;
       text-transform: uppercase;
     }
+
     .field-value {
       display: block;
       color: var(--ink);
@@ -94,13 +117,18 @@
       text-decoration: none;
       overflow-wrap: anywhere;
     }
-    .address { line-height: 1.8; }
+
+    .address {
+      line-height: 1.8;
+    }
+
     .actions {
       display: flex;
       flex-direction: column;
       gap: 15px;
       margin-top: 17px;
     }
+
     .button {
       min-height: 67px;
       padding: 14px 18px;
@@ -115,58 +143,99 @@
       line-height: 1.2;
       font-weight: 700;
     }
+
     .call { background: var(--navy); }
     .whatsapp { background: var(--green); }
     .email { background: var(--maroon); }
     .save { background: var(--slate); }
+
     @media (max-width: 420px) {
-      h1 { font-size: clamp(27px, 6vw, 36px); }
-      .details { padding-left: 32px; padding-right: 32px; }
+      h1 {
+        font-size: clamp(27px, 6vw, 36px);
+      }
+
+      .details {
+        padding-left: 32px;
+        padding-right: 32px;
+      }
     }
+
     @media (max-width: 350px) {
-      .details { padding-left: 22px; padding-right: 22px; }
-      .field-value, .button { font-size: 18px; }
+      .details {
+        padding-left: 22px;
+        padding-right: 22px;
+      }
+
+      .field-value, .button {
+        font-size: 18px;
+      }
     }
   </style>
 </head>
+
 <body>
   <main class="card">
+
     <header class="header">
       <div class="avatar" aria-hidden="true">NH</div>
       <h1>Noor Ahmad Hotaki</h1>
       <p class="designation">STM</p>
+      <p class="company">Bharat Parenterals Limited</p>
     </header>
 
     <section class="details" aria-label="Contact details">
+
       <div class="field">
         <span class="field-label">Mobile</span>
-        <a class="field-value" href="tel:+93700378689">+93 700 378 689</a>
+        <a class="field-value" href="tel:+93700378689">
+          +93 700 378 689
+        </a>
       </div>
 
       <div class="field">
         <span class="field-label">Office Mobile</span>
-        <a class="field-value" href="tel:+93700003612">+93 700 003 612</a>
+        <a class="field-value" href="tel:+93700003612">
+          +93 700 003 612
+        </a>
       </div>
 
       <div class="field">
         <span class="field-label">Email</span>
-        <a class="field-value" href="mailto:mumtazamin6666@gmail.com">mumtazamin6666@gmail.com</a>
+        <a class="field-value" href="mailto:mumtazamin6666@gmail.com">
+          mumtazamin6666@gmail.com
+        </a>
       </div>
 
       <div class="field">
         <span class="field-label">Office Address</span>
-        <span class="field-value address">New Shahid Limited<br>
+        <span class="field-value address">
+          New Shahid Limited<br>
           Ayoubi Darmal Market<br>
           3rd Floor, Shah Zaman Watt<br>
-          Kandahar, Afghanistan</span>
+          Kandahar, Afghanistan
+        </span>
       </div>
 
       <nav class="actions" aria-label="Contact actions">
-        <a class="button call" href="tel:+93700003612">Call Now</a>
-        <a class="button whatsapp" href="https://wa.me/93700378689" target="_blank" rel="noopener">WhatsApp</a>
-        <a class="button email" href="mailto:mumtazamin6666@gmail.com">Send Email</a>
-        <a class="button save" href="contact.vcf" download>Save Contact</a>
+
+        <a class="button call" href="tel:+93700003612">
+          Call Now
+        </a>
+
+        <a class="button whatsapp" href="https://wa.me/93700378689" target="_blank" rel="noopener">
+          WhatsApp
+        </a>
+
+        <a class="button email" href="mailto:mumtazamin6666@gmail.com">
+          Send Email
+        </a>
+
+        <a class="button save" href="contact.vcf" download>
+          Save Contact
+        </a>
+
       </nav>
+
     </section>
   </main>
 </body>
